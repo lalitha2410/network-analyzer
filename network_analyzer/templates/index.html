@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>5G Network KPI Analyzer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <span class="brand-text">NDO Analyzer</span>
+      </div>
+      <nav class="nav">
+        <a href="#overview" class="nav-item active" onclick="showSection('overview', this)">Overview</a>
+        <a href="#sites" class="nav-item" onclick="showSection('sites', this)">Site Analysis</a>
+        <a href="#anomalies" class="nav-item" onclick="showSection('anomalies', this)">Anomalies</a>
+        <a href="#technology" class="nav-item" onclick="showSection('technology', this)">Technology</a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="status-dot"></div>
+        <span>Live Data Feed</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <h1 id="section-title">Network Overview</h1>
+          <span id="section-sub">Global KPI Summary</span>
+        </div>
+        <div class="topbar-right">
+          <div class="tag" id="overall-grade">--</div>
+          <div class="score-box">
+            <span class="score-label">Score</span>
+            <span class="score-value" id="overall-score">--</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- OVERVIEW -->
+      <section id="section-overview" class="section active">
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-label">Total Records</span>
+            <span class="kpi-value" id="total-records">--</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Sites Monitored</span>
+            <span class="kpi-value" id="total-sites">--</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Anomalies Detected</span>
+            <span class="kpi-value anomaly" id="total-anomalies">--</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Anomaly Rate</span>
+            <span class="kpi-value anomaly" id="anomaly-rate">--</span>
+          </div>
+        </div>
+
+        <div class="chart-row">
+          <div class="chart-box wide">
+            <div class="chart-header">
+              <span class="chart-title">Throughput Distribution by Site</span>
+            </div>
+            <canvas id="throughputChart"></canvas>
+          </div>
+          <div class="chart-box">
+            <div class="chart-header">
+              <span class="chart-title">Latency Distribution</span>
+            </div>
+            <canvas id="latencyChart"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <!-- SITES -->
+      <section id="section-sites" class="section">
+        <div class="table-box">
+          <div class="chart-header">
+            <span class="chart-title">Per-Site Performance</span>
+          </div>
+          <table class="data-table" id="sites-table">
+            <thead>
+              <tr>
+                <th>Site ID</th>
+                <th>Score</th>
+                <th>Grade</th>
+                <th>Avg Throughput</th>
+                <th>Avg Latency</th>
+                <th>Call Drop %</th>
+                <th>Anomalies</th>
+              </tr>
+            </thead>
+            <tbody id="sites-tbody"></tbody>
+          </table>
+        </div>
+        <div class="chart-row">
+          <div class="chart-box wide">
+            <div class="chart-header"><span class="chart-title">Performance Score by Site</span></div>
+            <canvas id="siteScoreChart"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <!-- ANOMALIES -->
+      <section id="section-anomalies" class="section">
+        <div class="table-box">
+          <div class="chart-header">
+            <span class="chart-title">Detected Anomalies</span>
+            <span class="chart-sub">Isolation Forest — top 20 by score</span>
+          </div>
+          <table class="data-table" id="anomaly-table">
+            <thead>
+              <tr>
+                <th>Timestamp</th>
+                <th>Site</th>
+                <th>Tech</th>
+                <th>Throughput (Mbps)</th>
+                <th>Latency (ms)</th>
+                <th>Drop Rate %</th>
+                <th>Score</th>
+              </tr>
+            </thead>
+            <tbody id="anomaly-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- TECHNOLOGY -->
+      <section id="section-technology" class="section">
+        <div class="chart-row">
+          <div class="chart-box">
+            <div class="chart-header"><span class="chart-title">4G vs 5G — Throughput</span></div>
+            <canvas id="techThroughputChart"></canvas>
+          </div>
+          <div class="chart-box">
+            <div class="chart-header"><span class="chart-title">4G vs 5G — Latency</span></div>
+            <canvas id="techLatencyChart"></canvas>
+          </div>
+        </div>
+        <div id="tech-cards" class="kpi-grid" style="margin-top:24px;"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="/static/js/main.js"></script>
+</body>
+</html>

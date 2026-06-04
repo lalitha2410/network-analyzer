@@ -1,0 +1,330 @@
+{
+  "meta": {
+    "total_records": 500,
+    "total_sites": 5,
+    "date_range": {
+      "start": "2024-01-01 01:00:00",
+      "end": "2024-01-21 19:00:00"
+    },
+    "total_anomalies_detected": 30,
+    "anomaly_rate_pct": 6.0,
+    "overall_network_score": 83.8,
+    "overall_grade": "Good"
+  },
+  "kpi_summary": {
+    "rsrp_dbm": {
+      "mean": -84.94,
+      "median": -84.62,
+      "std": 15.96,
+      "min": -135.83,
+      "max": -37.87
+    },
+    "sinr_db": {
+      "mean": 12.02,
+      "median": 11.77,
+      "std": 6.08,
+      "min": -4.84,
+      "max": 30.52
+    },
+    "throughput_mbps": {
+      "mean": 83.6,
+      "median": 60.34,
+      "std": 86.65,
+      "min": 0.04,
+      "max": 652.71
+    },
+    "latency_ms": {
+      "mean": 18.84,
+      "median": 11.33,
+      "std": 31.38,
+      "min": 0.03,
+      "max": 294.21
+    },
+    "prb_utilization_pct": {
+      "mean": 53.07,
+      "median": 53.86,
+      "std": 24.58,
+      "min": 10.27,
+      "max": 94.8
+    },
+    "handover_success_rate_pct": {
+      "mean": 92.2,
+      "median": 92.08,
+      "std": 4.42,
+      "min": 85.0,
+      "max": 99.95
+    },
+    "call_drop_rate_pct": {
+      "mean": 2.76,
+      "median": 2.6,
+      "std": 2.36,
+      "min": 0.0,
+      "max": 19.87
+    }
+  },
+  "site_analysis": {
+    "SITE_MUM_001": {
+      "total_records": 113,
+      "anomaly_count": 5,
+      "anomaly_rate_pct": 4.4,
+      "performance_score": 90,
+      "grade": "Excellent",
+      "avg_throughput_mbps": 89.49,
+      "avg_latency_ms": 15.23,
+      "avg_rsrp_dbm": -84.75,
+      "avg_sinr_db": 11.7,
+      "avg_call_drop_rate_pct": 2.36,
+      "avg_handover_success_pct": 92.26
+    },
+    "SITE_HYD_001": {
+      "total_records": 102,
+      "anomaly_count": 6,
+      "anomaly_rate_pct": 5.9,
+      "performance_score": 90,
+      "grade": "Excellent",
+      "avg_throughput_mbps": 86.41,
+      "avg_latency_ms": 19.29,
+      "avg_rsrp_dbm": -86.57,
+      "avg_sinr_db": 11.31,
+      "avg_call_drop_rate_pct": 2.83,
+      "avg_handover_success_pct": 92.77
+    },
+    "SITE_BLR_001": {
+      "total_records": 84,
+      "anomaly_count": 10,
+      "anomaly_rate_pct": 11.9,
+      "performance_score": 67,
+      "grade": "Needs Attention",
+      "avg_throughput_mbps": 94.16,
+      "avg_latency_ms": 20.32,
+      "avg_rsrp_dbm": -85.17,
+      "avg_sinr_db": 12.03,
+      "avg_call_drop_rate_pct": 3.32,
+      "avg_handover_success_pct": 92.05
+    },
+    "SITE_BLR_002": {
+      "total_records": 93,
+      "anomaly_count": 5,
+      "anomaly_rate_pct": 5.4,
+      "performance_score": 82,
+      "grade": "Good",
+      "avg_throughput_mbps": 74.87,
+      "avg_latency_ms": 20.36,
+      "avg_rsrp_dbm": -85.11,
+      "avg_sinr_db": 12.34,
+      "avg_call_drop_rate_pct": 2.78,
+      "avg_handover_success_pct": 91.81
+    },
+    "SITE_HYD_002": {
+      "total_records": 108,
+      "anomaly_count": 4,
+      "anomaly_rate_pct": 3.7,
+      "performance_score": 90,
+      "grade": "Excellent",
+      "avg_throughput_mbps": 74.08,
+      "avg_latency_ms": 19.75,
+      "avg_rsrp_dbm": -83.27,
+      "avg_sinr_db": 12.72,
+      "avg_call_drop_rate_pct": 2.65,
+      "avg_handover_success_pct": 92.07
+    }
+  },
+  "technology_breakdown": {
+    "5G": {
+      "count": 328,
+      "avg_throughput_mbps": 84.86,
+      "avg_latency_ms": 18.05,
+      "avg_sinr_db": 12.05,
+      "anomaly_rate_pct": 6.7
+    },
+    "4G": {
+      "count": 172,
+      "avg_throughput_mbps": 81.2,
+      "avg_latency_ms": 20.36,
+      "avg_sinr_db": 11.94,
+      "anomaly_rate_pct": 4.7
+    }
+  },
+  "anomalies": [
+    {
+      "timestamp": "2024-01-10 14:00:00",
+      "site_id": "SITE_BLR_001",
+      "technology": "5G",
+      "throughput_mbps": 66.28,
+      "latency_ms": 255.84229571764396,
+      "call_drop_rate_pct": 1.83,
+      "anomaly_score": -0.1254074951684142
+    },
+    {
+      "timestamp": "2024-01-03 04:00:00",
+      "site_id": "SITE_HYD_002",
+      "technology": "5G",
+      "throughput_mbps": 370.1,
+      "latency_ms": 245.3866148564608,
+      "call_drop_rate_pct": 1.16,
+      "anomaly_score": -0.11008019628898702
+    },
+    {
+      "timestamp": "2024-01-10 05:00:00",
+      "site_id": "SITE_BLR_001",
+      "technology": "5G",
+      "throughput_mbps": 25.06,
+      "latency_ms": 8.37,
+      "call_drop_rate_pct": 19.86687611617024,
+      "anomaly_score": -0.10679333423063841
+    },
+    {
+      "timestamp": "2024-01-05 00:00:00",
+      "site_id": "SITE_BLR_002",
+      "technology": "4G",
+      "throughput_mbps": 5.0,
+      "latency_ms": 294.21218106354587,
+      "call_drop_rate_pct": 2.67,
+      "anomaly_score": -0.08753427163105398
+    },
+    {
+      "timestamp": "2024-01-10 13:00:00",
+      "site_id": "SITE_BLR_001",
+      "technology": "4G",
+      "throughput_mbps": 138.6,
+      "latency_ms": 228.23264758664507,
+      "call_drop_rate_pct": 2.82,
+      "anomaly_score": -0.07459075371919655
+    },
+    {
+      "timestamp": "2024-01-17 19:00:00",
+      "site_id": "SITE_MUM_001",
+      "technology": "5G",
+      "throughput_mbps": 111.47,
+      "latency_ms": 2.15,
+      "call_drop_rate_pct": 14.144083977184952,
+      "anomaly_score": -0.07173287011662788
+    },
+    {
+      "timestamp": "2024-01-10 19:00:00",
+      "site_id": "SITE_HYD_002",
+      "technology": "5G",
+      "throughput_mbps": 91.34,
+      "latency_ms": 27.8,
+      "call_drop_rate_pct": 15.684319543305032,
+      "anomaly_score": -0.06927373433715178
+    },
+    {
+      "timestamp": "2024-01-07 22:00:00",
+      "site_id": "SITE_MUM_001",
+      "technology": "5G",
+      "throughput_mbps": 444.21,
+      "latency_ms": 28.52,
+      "call_drop_rate_pct": 4.54,
+      "anomaly_score": -0.059063288998229435
+    },
+    {
+      "timestamp": "2024-01-10 14:00:00",
+      "site_id": "SITE_HYD_001",
+      "technology": "5G",
+      "throughput_mbps": 69.24,
+      "latency_ms": 264.88026384937973,
+      "call_drop_rate_pct": 3.06,
+      "anomaly_score": -0.05771425746541681
+    },
+    {
+      "timestamp": "2024-01-11 15:00:00",
+      "site_id": "SITE_BLR_001",
+      "technology": "4G",
+      "throughput_mbps": 615.43,
+      "latency_ms": 0.08,
+      "call_drop_rate_pct": 2.5,
+      "anomaly_score": -0.053256488090868914
+    },
+    {
+      "timestamp": "2024-01-15 01:00:00",
+      "site_id": "SITE_HYD_002",
+      "technology": "5G",
+      "throughput_mbps": 423.57,
+      "latency_ms": 7.78,
+      "call_drop_rate_pct": 0.31,
+      "anomaly_score": -0.05198864871817044
+    },
+    {
+      "timestamp": "2024-01-13 05:00:00",
+      "site_id": "SITE_BLR_002",
+      "technology": "4G",
+      "throughput_mbps": 319.86,
+      "latency_ms": 152.91720755521217,
+      "call_drop_rate_pct": 3.12,
+      "anomaly_score": -0.04542807840417562
+    },
+    {
+      "timestamp": "2024-01-17 17:00:00",
+      "site_id": "SITE_BLR_002",
+      "technology": "5G",
+      "throughput_mbps": 221.29,
+      "latency_ms": 157.05875691900283,
+      "call_drop_rate_pct": 0.89,
+      "anomaly_score": -0.04493315913895357
+    },
+    {
+      "timestamp": "2024-01-05 07:00:00",
+      "site_id": "SITE_BLR_002",
+      "technology": "5G",
+      "throughput_mbps": 180.03,
+      "latency_ms": 178.31910416601667,
+      "call_drop_rate_pct": 3.27,
+      "anomaly_score": -0.04268154888440523
+    },
+    {
+      "timestamp": "2024-01-14 18:00:00",
+      "site_id": "SITE_BLR_001",
+      "technology": "5G",
+      "throughput_mbps": 652.71,
+      "latency_ms": 2.01,
+      "call_drop_rate_pct": 4.79,
+      "anomaly_score": -0.039095307000237556
+    },
+    {
+      "timestamp": "2024-01-10 14:00:00",
+      "site_id": "SITE_MUM_001",
+      "technology": "5G",
+      "throughput_mbps": 602.85,
+      "latency_ms": 6.09,
+      "call_drop_rate_pct": 4.93,
+      "anomaly_score": -0.03695066270379921
+    },
+    {
+      "timestamp": "2024-01-07 18:00:00",
+      "site_id": "SITE_BLR_001",
+      "technology": "5G",
+      "throughput_mbps": 77.84,
+      "latency_ms": 18.71,
+      "call_drop_rate_pct": 19.358261334028228,
+      "anomaly_score": -0.03449028700948964
+    },
+    {
+      "timestamp": "2024-01-11 19:00:00",
+      "site_id": "SITE_BLR_002",
+      "technology": "5G",
+      "throughput_mbps": 33.46,
+      "latency_ms": 5.9,
+      "call_drop_rate_pct": 16.095058910049833,
+      "anomaly_score": -0.030429478676299748
+    },
+    {
+      "timestamp": "2024-01-15 08:00:00",
+      "site_id": "SITE_HYD_001",
+      "technology": "5G",
+      "throughput_mbps": 147.73,
+      "latency_ms": 4.31,
+      "call_drop_rate_pct": 17.9199303340571,
+      "anomaly_score": -0.03028094459893471
+    },
+    {
+      "timestamp": "2024-01-15 01:00:00",
+      "site_id": "SITE_BLR_001",
+      "technology": "5G",
+      "throughput_mbps": 9.59,
+      "latency_ms": 38.96,
+      "call_drop_rate_pct": 14.570596592657765,
+      "anomaly_score": -0.02399799089194654
+    }
+  ]
+}
